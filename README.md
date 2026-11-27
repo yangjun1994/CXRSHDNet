@@ -1,4 +1,4 @@
-# SHDCXRNet
+# CXRSHDNet
 
 This is a SHD screening network.
 
